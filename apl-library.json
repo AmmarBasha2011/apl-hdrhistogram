@@ -1,20 +1,20 @@
 {
-  "name": "hdrhistogram",
-  "package": "hdrhistogram",
-  "version": "1.0.0",
-  "title": "مكتبة hdrhistogram — مكتبة hdrh للغة APL للغة APL",
-  "description": "مكتبة hdrh للغة APL. كلمات عربية للغة APL تلف حزمة hdrh.",
-  "entry": "hdrhistogram_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "hdrhistogram"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "hdrhistogram"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-hdrhistogram"
+ "name": "hdrhistogram",
+ "package": "hdrhistogram",
+ "version": "1.0.0",
+ "title": "مكتبة hdrhistogram للغة APL",
+ "description": "مكتبة hdrh للغة APL. كلمات عربية للغة APL تلف حزمة hdrh.",
+ "entry": "hdrhistogram_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "hdrhistogram"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "hdrhistogram"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-hdrhistogram"
 }
